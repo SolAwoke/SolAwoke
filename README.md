@@ -19,7 +19,6 @@ Information Systems student passionate about full-stack development, cybersecuri
 - 🎓 **BSc Information Systems**, Addis Ababa University — 2023–present
 - 💻 Building full-stack web apps with **React, Node.js/Express, and SQLite/MySQL**
 - 📚 Currently learning **React Hooks** through the Evangadi Full Stack course
-- 🚀 Open to **internships and junior full-stack developer roles**
 - 🌍 Based in **Addis Ababa, Ethiopia** · Amharic (native) · English
 
 ---
